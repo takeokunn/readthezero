@@ -26,7 +26,7 @@ jobs:
       # activates fully (pull + auto-push) once takeokunn-readthezero is created.
       - name: Setup Cachix
         continue-on-error: true
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: takeokunn-readthezero
           extraPullNames: takeokunn-nixos-configuration
